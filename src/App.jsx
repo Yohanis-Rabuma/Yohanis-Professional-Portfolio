@@ -213,11 +213,18 @@ function App() {
           <p className="section-label">MY RECENT WORK</p>
           <h2>Featured <span>Projects</span></h2>
 
+          {/* Project 1 */}
           <div className="project-card">
             <div className="project-number">01</div>
 
             <div>
               <h3>Student Management System</h3>
+
+              <img
+                src="/dashboard.png"
+                alt="Student Management System Dashboard"
+                className="project-image"
+              />
 
               <p>
                 A React-based application with student management,
@@ -253,6 +260,7 @@ function App() {
             </div>
           </div>
 
+          {/* Project 2 */}
           <div className="project-card">
             <div className="project-number">02</div>
 

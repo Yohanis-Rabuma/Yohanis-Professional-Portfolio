@@ -814,3 +814,13 @@ footer {
     box-sizing: border-box;
   }
 }
+.project-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: contain;
+  object-position: center;
+  margin: 20px 0;
+  border-radius: 12px;
+}
