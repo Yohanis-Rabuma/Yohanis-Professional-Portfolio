@@ -721,6 +721,7 @@ footer {
 }
 
 /* PROJECT ACTION BUTTONS */
+
 .project-actions {
   display: flex;
   flex-wrap: wrap;
@@ -741,6 +742,7 @@ footer {
 }
 
 /* CONTACT DETAILS */
+
 .contact-details {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -781,6 +783,7 @@ footer {
 }
 
 /* CONTACT SOCIAL LINKS */
+
 .social-links {
   display: flex;
   flex-wrap: wrap;
@@ -798,6 +801,7 @@ footer {
 }
 
 /* MOBILE RESPONSIVENESS */
+
 @media (max-width: 600px) {
   .contact-details {
     grid-template-columns: 1fr;
@@ -814,11 +818,14 @@ footer {
     box-sizing: border-box;
   }
 }
+
+/* PROJECT IMAGE - SHOW FULL IMAGE */
+
 .project-image {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 500px;
+  max-height: none;
   object-fit: contain;
   object-position: center;
   margin: 20px 0;

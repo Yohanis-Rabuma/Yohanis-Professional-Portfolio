@@ -222,14 +222,14 @@ function App() {
 
               <img
                 src="/dashboard.png"
-                alt="Student Management System Dashboard"
+                alt="Student Management System Students Page"
                 className="project-image"
               />
 
               <p>
-                A React-based application with student management,
-                search, sorting, pagination, authentication and
-                responsive interface features.
+                A React-based student management application featuring
+                student records, search, sorting, pagination,
+                authentication and a responsive interface.
               </p>
 
               <div className="project-tags">
