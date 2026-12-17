@@ -831,3 +831,33 @@ footer {
   margin: 20px 0;
   border-radius: 12px;
 }
+
+.project-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 28px;
+}
+
+.project-screenshot {
+  width: 100%;
+}
+
+.project-screenshot h4 {
+  color: #93c5fd;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  margin: 0;
+  border-radius: 12px;
+  border: 1px solid #475569;
+}

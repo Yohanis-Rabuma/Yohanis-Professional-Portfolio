@@ -217,14 +217,8 @@ function App() {
           <div className="project-card">
             <div className="project-number">01</div>
 
-            <div>
+            <div className="project-content">
               <h3>Student Management System</h3>
-
-              <img
-                src="/dashboard.png"
-                alt="Student Management System Students Page"
-                className="project-image"
-              />
 
               <p>
                 A React-based student management application featuring
@@ -236,6 +230,38 @@ function App() {
                 <span>React</span>
                 <span>JavaScript</span>
                 <span>CSS</span>
+              </div>
+
+              {/* Project screenshots in requested order */}
+              <div className="project-gallery">
+
+                <div className="project-screenshot">
+                  <h4>01. Login Page</h4>
+                  <img
+                    src="/login-page.png"
+                    alt="Student Management System Login Page"
+                    className="project-image"
+                  />
+                </div>
+
+                <div className="project-screenshot">
+                  <h4>02. Dashboard Page</h4>
+                  <img
+                    src="/dashboard-page.png"
+                    alt="Student Management System Dashboard Page"
+                    className="project-image"
+                  />
+                </div>
+
+                <div className="project-screenshot">
+                  <h4>03. Students Page</h4>
+                  <img
+                    src="/dashboard.png"
+                    alt="Student Management System Students Page"
+                    className="project-image"
+                  />
+                </div>
+
               </div>
 
               <div className="project-actions">
